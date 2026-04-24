@@ -1,0 +1,24 @@
+# PyCharm
+.idea/
+.idea_modules/
+cmake-build-*/
+*.iws
+*.iml
+
+# Python & Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Project Specific (Flask & Watson)
+.env
+.flaskenv
+instance/
+*credentials.json
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
